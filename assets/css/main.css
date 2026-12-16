@@ -396,24 +396,41 @@ p {
 .consortium-logos {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px;
 }
 
 .academic-affiliations {
   flex-wrap: wrap;
-  gap: 12px 28px;
   align-self: center;
 }
 
-.academic-affiliations p {
-  margin: 0;
+.lab-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
   font-size: 0.92rem;
 }
 
-.academic-affiliations a {
+.lab-link img {
+  padding: 2px 6px;
+  background: var(--hero);
+  border-radius: 4px;
+}
+
+.lab-link span {
+  color: var(--muted);
+}
+
+.lab-link strong {
   display: block;
+  color: var(--teal-dark);
   font-size: 1.05rem;
-  font-weight: 700;
+  text-decoration: underline;
+}
+
+.lab-link:hover strong {
+  color: var(--coral-dark);
 }
 
 .ac-logo {
